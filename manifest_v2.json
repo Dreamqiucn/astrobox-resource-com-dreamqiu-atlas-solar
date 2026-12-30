@@ -53,79 +53,79 @@
   ],
   "downloads": {
     "xmb10": {
-      "version": "1.0.0",
+      "version": "1.1.0",
       "file_name": "",
-      "versionCode": 141,
+      "versionCode": 142,
       "updatelogs": [
         {
-          "version": "1.0.0",
-          "content": "首次发布，包含 20 颗天体、26 种工具和 18 项成就，支持独立选购恒星系拓展包。"
+          "version": "1.1.0",
+          "content": "新增局内横屏设置，适用于自由破坏和恒星系，重启后保留选择。修复操作震动反馈，开启时可试震，攻击命中时也有反馈。"
         }
       ]
     },
     "xmb10nfc": {
-      "version": "1.0.0",
+      "version": "1.1.0",
       "file_name": "",
-      "versionCode": 141,
+      "versionCode": 142,
       "updatelogs": [
         {
-          "version": "1.0.0",
-          "content": "首次发布，包含 20 颗天体、26 种工具和 18 项成就，支持独立选购恒星系拓展包。"
+          "version": "1.1.0",
+          "content": "新增局内横屏设置，适用于自由破坏和恒星系，重启后保留选择。修复操作震动反馈，开启时可试震，攻击命中时也有反馈。"
         }
       ]
     },
     "xmb10p": {
-      "version": "1.0.0",
+      "version": "1.1.0",
       "file_name": "",
-      "versionCode": 141,
+      "versionCode": 142,
       "updatelogs": [
         {
-          "version": "1.0.0",
-          "content": "首次发布，包含 20 颗天体、26 种工具和 18 项成就，支持独立选购恒星系拓展包。"
+          "version": "1.1.0",
+          "content": "新增局内横屏设置，适用于自由破坏和恒星系，重启后保留选择。修复操作震动反馈，开启时可试震，攻击命中时也有反馈。"
         }
       ]
     },
     "xmb11": {
-      "version": "1.0.0",
+      "version": "1.1.0",
       "file_name": "",
-      "versionCode": 141,
+      "versionCode": 142,
       "updatelogs": [
         {
-          "version": "1.0.0",
-          "content": "首次发布，包含 20 颗天体、26 种工具和 18 项成就，支持独立选购恒星系拓展包。"
+          "version": "1.1.0",
+          "content": "新增局内横屏设置，适用于自由破坏和恒星系，重启后保留选择。修复操作震动反馈，开启时可试震，攻击命中时也有反馈。"
         }
       ]
     },
     "xmb11nfc": {
-      "version": "1.0.0",
+      "version": "1.1.0",
       "file_name": "",
-      "versionCode": 141,
+      "versionCode": 142,
       "updatelogs": [
         {
-          "version": "1.0.0",
-          "content": "首次发布，包含 20 颗天体、26 种工具和 18 项成就，支持独立选购恒星系拓展包。"
+          "version": "1.1.0",
+          "content": "新增局内横屏设置，适用于自由破坏和恒星系，重启后保留选择。修复操作震动反馈，开启时可试震，攻击命中时也有反馈。"
         }
       ]
     },
     "xmb9p": {
-      "version": "1.0.0",
+      "version": "1.1.0",
       "file_name": "",
-      "versionCode": 141,
+      "versionCode": 142,
       "updatelogs": [
         {
-          "version": "1.0.0",
-          "content": "首次发布，包含 20 颗天体、26 种工具和 18 项成就，支持独立选购恒星系拓展包。"
+          "version": "1.1.0",
+          "content": "新增局内横屏设置，适用于自由破坏和恒星系，重启后保留选择。修复操作震动反馈，开启时可试震，攻击命中时也有反馈。"
         }
       ]
     },
     "xmb9": {
-      "version": "1.0.0",
+      "version": "1.1.0",
       "file_name": "",
-      "versionCode": 141,
+      "versionCode": 142,
       "updatelogs": [
         {
-          "version": "1.0.0",
-          "content": "首次发布，包含 20 颗天体、26 种工具和 18 项成就，支持独立选购恒星系拓展包。"
+          "version": "1.1.0",
+          "content": "新增局内横屏设置，适用于自由破坏和恒星系，重启后保留选择。修复操作震动反馈，开启时可试震，攻击命中时也有反馈。"
         }
       ]
     }
